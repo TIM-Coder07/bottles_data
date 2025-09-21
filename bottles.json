@@ -1,0 +1,37 @@
+[
+  {
+    "id": 1,
+    "brand": "Aquafina",
+    "capacity": "500ml",
+    "material": "Plastic",
+    "price": 1.2
+  },
+  {
+    "id": 2,
+    "brand": "Evian",
+    "capacity": "1L",
+    "material": "Plastic",
+    "price": 2.5
+  },
+  {
+    "id": 3,
+    "brand": "Hydro Flask",
+    "capacity": "750ml",
+    "material": "Stainless Steel",
+    "price": 34.95
+  },
+  {
+    "id": 4,
+    "brand": "Nalgene",
+    "capacity": "1L",
+    "material": "Tritan Plastic",
+    "price": 15.99
+  },
+  {
+    "id": 5,
+    "brand": "S’well",
+    "capacity": "500ml",
+    "material": "Stainless Steel",
+    "price": 25
+  }
+]
